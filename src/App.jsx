@@ -509,9 +509,9 @@ function App() {
               <div className="portrait-backdrop"></div>
               <div className="portrait-outline"></div>
 
-              <div className="portrait-photo">
-                <img src="/images/munawar.jpg" alt="Munawar Ali" />
-              </div>
+             <div className="portrait-photo">
+  <img src={`${import.meta.env.BASE_URL}images/munawar.jpg`} alt="Munawar Ali" />
+</div>
 
               <div className="portrait-index">
                 <span>01</span>
