@@ -383,12 +383,7 @@ function App() {
                 Explore Projects <span>↗</span>
               </button>
 
-              <button
-                className="secondary-button"
-                onClick={() => scrollTo("contact")}
-              >
-                Let's Work Together
-              </button>
+          
 
 
 <a
