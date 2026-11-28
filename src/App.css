@@ -7925,3 +7925,37 @@ main, .navbar, .footer, .marquee {
     min-height: 170px !important;
   }
 }
+.hero-buttons .secondary-button {
+  min-width: 190px;
+  min-height: 54px;
+  padding: 0 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+/* LIGHT THEME */
+body.light-theme .hero-buttons .primary-button {
+  background: #172b3a;
+  color: #ffffff;
+  border: 1px solid #172b3a;
+}
+
+body.light-theme .hero-buttons .secondary-button {
+  background: #ffffff;
+  color: #172b3a;
+  border: 1px solid #172b3a;
+}
+
+/* DARK THEME */
+body.dark-theme .hero-buttons .primary-button {
+  background: #ffffff;
+  color: #172b3a;
+  border: 1px solid #ffffff;
+}
+
+body.dark-theme .hero-buttons .secondary-button {
+  background: #172b3a;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
