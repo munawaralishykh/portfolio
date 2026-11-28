@@ -389,6 +389,18 @@ function App() {
               >
                 Let's Work Together
               </button>
+
+
+<a
+  href={`${import.meta.env.BASE_URL}Munawar-CV.pdf`}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="secondary-button"
+>
+  My CV <span>↗</span>
+</a>
+
+
             </div>
           </div>
 
